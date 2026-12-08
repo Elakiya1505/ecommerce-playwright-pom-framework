@@ -27,26 +27,31 @@ Reduced duplication
 Increased scalability
 Cleaner, business-readable test cases
 
-📁 Project Structure
-ecommerce-playwright-pom-framework
-│
-├── pages/               # Page classes (locators + actions)
+ecommerce-playwright-pom-framework/
+├── .github/
+│   └── workflows/
+│       └── playwright.yml
+├── pages/
 │   ├── HomePage.js
 │   ├── LoginPage.js
 │   ├── AccountPage.js
 │   ├── CategoryPage.js
-│   └── ProductPage.js
-│
-├── tests/               # Test specifications
+│   ├── ProductPage.js
+│   ├── CheckoutPage.js
+│   └── AffiliatePage.js
+├── tests/
 │   ├── TC01_LaunchApplication.spec.js
 │   ├── TC02_Login.spec.js
-│   └── TC03_AddToCart.spec.js
-│
-├── utils/               # Test data
+│   ├── TC03_AddToCart.spec.js
+│   ├── TC04_CompletePurchase.spec.js
+│   ├── TC05_AddToWishList.spec.js
+│   └── TC06_AddAffiliate.spec.js
+├── utils/
 │   └── CloudBerryStoreTestData.json
-│
-├── playwright.config.js
+├── .gitignore
 ├── package.json
+├── package-lock.json
+├── playwright.config.js
 └── README.md
 
 🧪 Test Scenarios
