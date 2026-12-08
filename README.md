@@ -16,6 +16,7 @@ Application under test: CloudBerry Store
 🏗️ Architecture Overview
 Test Specifications → Page Objects → Browser Actions → Web Application
 Page objects encapsulate locators and reusable actions, keeping test scripts clean, readable, and easy to maintain.
+
 📁 Project Structure
 ecommerce-playwright-pom-framework/
 ├── .github/
@@ -43,6 +44,7 @@ ecommerce-playwright-pom-framework/
 ├── package.json
 ├── package-lock.json
 └── README.md
+
 🧪 Test Scenarios
 Test ID	Test Scenario
 TC01	Launch application and validate page title
